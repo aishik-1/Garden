@@ -1,0 +1,6 @@
+{
+  "name": "Verdant Sanctuary",
+  "description": "An interactive 3D botanical garden sanctuary with living flora, a koi lily pond, wooden pergola, day-night atmospheres, and hands-on planting and tending.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
